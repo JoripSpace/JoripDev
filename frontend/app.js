@@ -71,7 +71,7 @@ function enter(tour){if(inside())return;hero.classList.add('on');if(scrollY)scro
 function leave(){hero.classList.remove('on');$$('.win:not(.hello)',os).forEach(w=>{w.hidden=true});dispatchEvent(new CustomEvent('os',{detail:{}}))}
 $('#enter').addEventListener('click',()=>enter(true))
 $('#leave').addEventListener('click',leave)
-$('.glass').addEventListener('click',()=>enter(true))
+os.addEventListener('click',e=>{if(!inside()&&!e.target.closest('a,button'))enter(true)})
 
 const clock=$('#clock'),tick=()=>{clock.textContent=new Date().toLocaleTimeString('ko-KR',{hour:'numeric',minute:'2-digit'})}
 tick();setInterval(tick,20000)

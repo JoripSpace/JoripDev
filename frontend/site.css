@@ -64,7 +64,7 @@ h1 .rest{opacity:0}h1:not(.done)>span:first-child::after{content:'';display:inli
 .on .hello{transition:.8s}.on #enter{display:none}
 @media(min-width:901px){.on .hello{left:196px;top:auto;bottom:34px;width:min(620px,48vw);transform:none}.on h1{font-size:clamp(36px,3.5vw,54px)}.on .hello .cap{height:42px;font-size:20px}.on .hello .in{padding:22px 26px 26px}.on .hello p,.on .go{font-size:22px}}
 .on .bar{opacity:1;transform:none;visibility:visible;transition-delay:.7s}.on .icons{opacity:1;visibility:visible;transition-delay:.7s}
-.hero:not(.on) .glass{pointer-events:auto}.hero:not(.on) .go{position:relative;z-index:2}.hero:not(.on) .os{pointer-events:none}
+.hero:not(.on) .os{cursor:pointer}
 
 .keyboard{position:absolute;z-index:1;left:50%;bottom:-6px;width:min(620px,48vw);transform:translateX(-56%) perspective(900px) rotateX(48deg);transform-origin:50% 100%;display:grid;gap:5px;padding:14px;border:3px solid var(--ink);border-radius:12px;background:var(--case);box-shadow:0 14px 0 -3px var(--dark),0 14px 0 var(--ink)}
 .keyboard div{display:flex;gap:5px}.keyboard i{flex:1 1 0;height:28px;border:2px solid var(--ink);border-radius:5px;background:#fbf7ea;box-shadow:inset 0 -5px 0 var(--shade)}

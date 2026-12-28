@@ -132,3 +132,5 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;pa
  .pick{grid-template-columns:1fr}.printer{height:96px}.printer i{height:72px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+aside{padding:8px 20px;background:var(--ink);color:#fff;font-size:15px;text-align:center}
+aside a{color:inherit;font-weight:700}

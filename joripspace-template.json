@@ -1,11 +1,10 @@
 {
   "schema_version": 1,
-  "template_id": "template_2aba5534362769ff7f457ec1",
-  "slug": "jorip-wedding",
-  "name": "Jorip 청첩장",
-  "version": "1.0.2",
-  "description": "사진과 예식 정보, 오시는 길, 계좌번호를 담은 모바일 청첩장 템플릿입니다. 하객은 참석 여부를 보내고 방명록에 축하 메시지를 남길 수 있습니다.",
-  "category": "general",
+  "slug": "jorip-dev",
+  "name": "개발자 포트폴리오 Jorip",
+  "version": "1.0.0",
+  "description": "개발자와 프리랜서를 위한 포트폴리오 템플릿입니다. 책상 위 컴퓨터를 켜면 화면 속으로 들어가 창을 끌고 명령어를 치며 작업물을 둘러보고, 아래로 내리면 인쇄된 이력서와 일 의뢰서가 이어집니다.",
+  "category": "developer",
   "source_root": ".",
   "default_ref": "main",
   "manifest_path": "joripspace-template.json"

@@ -81,11 +81,11 @@ h1 .rest{opacity:0}h1:not(.done)>span:first-child::after{content:'';display:inli
 .printer i::before{content:'';position:absolute;right:34px;top:24px;width:70px;height:12px;background:repeating-linear-gradient(90deg,#5df08a 0 12px,transparent 0 24px)}
 .printer b{position:absolute;left:50%;bottom:12px;width:min(1140px,calc(100% - 44px));height:16px;transform:translateX(-50%);background:var(--ink)}
 main{position:relative;z-index:4;width:min(1100px,calc(100% - 64px));margin:-26px auto 0;padding:0 78px 40px;background:radial-gradient(circle,var(--desk) 7px,var(--ink) 7px 8.500px,transparent 9px) 0 0/44px 36px repeat-y,radial-gradient(circle,var(--desk) 7px,var(--ink) 7px 8.500px,transparent 9px) 100% 0/44px 36px repeat-y,linear-gradient(90deg,transparent 43px,#c9c2de 43px 45px,transparent 45px calc(100% - 45px),#c9c2de calc(100% - 45px) calc(100% - 43px),transparent 0),repeating-linear-gradient(var(--paper) 0 54px,#f0ecff 54px 108px);box-shadow:14px 0 0 rgb(27 22 48/.18)}
-main section{padding:76px 0 70px;border-bottom:2px dashed #a79fc4;margin:0 -78px;padding-inline:78px}main section:last-child{border:0}
-h2{font-size:clamp(48px,6vw,84px);line-height:1.2;letter-spacing:-.03em}
-h3{font-size:clamp(26px,2.5vw,36px);line-height:1.35}
-.works{margin-top:34px;display:grid;gap:52px}
-.works li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;gap:12px 40px;align-items:start}.works canvas{grid-row:2/6;width:100%;image-rendering:pixelated;border:3px solid var(--ink)}
+main section{padding:64px 0 58px;border-bottom:2px dashed #a79fc4;margin:0 -78px;padding-inline:78px}main section:last-child{border:0}
+h2{font-size:clamp(38px,3.9vw,58px);line-height:1.2;letter-spacing:-.03em}
+h3{font-size:clamp(24px,2vw,29px);line-height:1.35}
+.works{margin-top:30px;display:grid;gap:42px}
+.works li{display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;gap:12px 40px;align-items:start}.works canvas{grid-row:2/6;width:100%;image-rendering:pixelated;border:3px solid var(--ink)}
 .works h3{grid-column:1/-1;display:flex;gap:18px;align-items:baseline}.works h3::after{content:'';flex:1;border-bottom:4px dotted var(--ink);transform:translateY(-6px)}.works h3 span{color:var(--blue)}
 .works dl{display:grid;gap:2px;grid-column:2}.works p,.works .visit{grid-column:2}.works dl div{display:grid;grid-template-columns:92px 1fr;gap:12px}
 .works .visit{justify-self:start;margin-top:0}

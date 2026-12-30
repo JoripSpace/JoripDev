@@ -3,7 +3,7 @@
   "template_id": "template_82b6d75c8dc416684e0c147c",
   "slug": "jorip-dev",
   "name": "개발자 포트폴리오 Jorip",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "개발자와 프리랜서를 위한 포트폴리오 템플릿입니다. 책상 위 컴퓨터를 켜면 화면 속으로 들어가 창을 끌고 명령어를 치며 작업물을 둘러보고, 아래로 내리면 인쇄된 이력서와 일 의뢰서가 이어집니다.",
   "category": "developer",
   "source_root": ".",
